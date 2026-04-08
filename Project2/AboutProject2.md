@@ -7,7 +7,7 @@ Project2 manages the **signal pantry**, a polite name for a collection of notes,
 This directory acts as the second branch of the repository and focuses on organizing incoming fragments into reusable bundles.
 
 $$
-bundle\_value = \sqrt{notes + samples + 1}
+bundle\_{value} = \sqrt{notes + samples + 1}
 $$
 
 ## Sections
